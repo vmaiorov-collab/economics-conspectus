@@ -440,8 +440,8 @@ details{margin-top:10px}summary{cursor:pointer;font-weight:700;color:var(--blue)
 .bar button:focus-visible,.fc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 .bar .act{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
 #deck{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px}
-.fc{perspective:1000px;height:230px;border:0;background:none;padding:0;cursor:pointer;font:inherit;color:inherit;text-align:left;border-radius:16px}
-.in{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d}
+.fc{display:block;width:100%;perspective:1000px;height:230px;cursor:pointer;border-radius:16px;-webkit-tap-highlight-color:transparent}
+.in{display:block;position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d}
 .fc.on .in{transform:rotateY(180deg)}
 .f,.b{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:16px;padding:18px;display:flex;flex-direction:column;overflow:auto}
 .f{background:var(--card);border:1px solid var(--line);justify-content:space-between}
@@ -511,9 +511,11 @@ const esc=s=>s.replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&q
 function draw(){
  const v=list.filter(c=>cur==='All'||c[0]===cur);
  cnt.textContent=v.length+' cards';
- deck.innerHTML=v.map(c=>'<button type="button" class="fc'+(allOn?' on':'')+'" aria-label="Flashcard: '+esc(c[1])+'"><span class="in"><span class="f"><span class="cat'+(c[0]==='Negative'?' n':'')+'">'+esc(c[0])+'</span><strong>'+esc(c[1])+'</strong><span class="hint">Tap to flip</span></span><span class="b">'+esc(c[2])+'</span></span></button>').join('');
+ deck.innerHTML=v.map(c=>'<div class="fc'+(allOn?' on':'')+'" role="button" tabindex="0" aria-pressed="'+allOn+'" aria-label="Flashcard: '+esc(c[1])+'. Answer: '+esc(c[2])+'"><div class="in"><div class="f"><span class="cat'+(c[0]==='Negative'?' n':'')+'">'+esc(c[0])+'</span><strong>'+esc(c[1])+'</strong><span class="hint">Tap to flip</span></div><div class="b">'+esc(c[2])+'</div></div></div>').join('');
 }
-deck.addEventListener('click',e=>{const b=e.target.closest('.fc');if(b)b.classList.toggle('on')});
+const flip=b=>{b.setAttribute('aria-pressed',b.classList.toggle('on'))};
+deck.addEventListener('click',e=>{const b=e.target.closest('.fc');if(b)flip(b)});
+deck.addEventListener('keydown',e=>{const b=e.target.closest('.fc');if(b&&(e.key==='Enter'||e.key===' ')){e.preventDefault();flip(b)}});
 bar.addEventListener('click',e=>{const b=e.target.closest('button[data-c]');if(!b)return;cur=b.dataset.c;for(const x of bar.querySelectorAll('button[data-c]'))x.setAttribute('aria-pressed',x===b?'true':'false');allOn=false;draw()});
 document.getElementById('shuf').addEventListener('click',()=>{for(let i=list.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[list[i],list[j]]=[list[j],list[i]]}allOn=false;draw()});
 document.getElementById('flipall').addEventListener('click',e=>{allOn=!allOn;e.target.textContent=allOn?'Hide answers':'Flip all';draw()});
