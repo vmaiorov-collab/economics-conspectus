@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Externalities revision guide</title>
+<meta name="claude:search" content="An economics revision guide on negative and positive externalities, merit and demerit goods, and the government policies used to correct them, for an International GCSE summative test. It has the social cost and social benefit formulas, supply-and-demand diagrams for taxes and subsidies, policy pros and cons, exam technique and model answers for 1, 2, 3, 6 and 9 mark questions, and a deck of flip flashcards. It looks like a bold red-and-blue study sheet.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--ink:light-dark(#15181d,#eef0f3);--mute:light-dark(#4b525c,#aab1bb);--red:light-dark(#d7261e,#ff6a5c);--redbg:light-dark(#ffe3dc,#2a1512);--blue:light-dark(#0b57d0,#7fb0ff);--bluebg:light-dark(#dcebff,#0f1b2e);--card:light-dark(#ffffff,#1b1f25);--line:light-dark(#d9dde3,#2e343d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.08;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,42px)}h3{font-size:20px}
+p{margin:0 0 .8em;max-width:70ch}
+.band{padding-block:clamp(32px,5vw,68px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:18px;color:var(--mute);max-width:62ch}
+svg text{font:600 11px Inter,sans-serif;fill:var(--ink)}
+.ax{stroke:var(--ink);stroke-width:1.6;fill:none}.ln{stroke:var(--ink);stroke-width:2.2;fill:none}.lr{stroke:var(--red);stroke-width:2.6;fill:none}.lb{stroke:var(--blue);stroke-width:2.6;fill:none}.ds{stroke:var(--mute);stroke-width:1;stroke-dasharray:4 4;fill:none}.wr{fill:var(--red);opacity:.28}.wb{fill:var(--blue);opacity:.28}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--redbg)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(36px,5.4vw,56px);font-weight:800}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.tags li{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-weight:600;font-size:14px}
+.big{background:var(--card);border-radius:18px;padding:12px 8px 4px;box-shadow:0 18px 40px -24px rgba(0,0,0,.35)}
+.big svg{width:100%;height:auto;display:block}
+.cap{font-size:14px;color:var(--mute);padding:4px 12px 10px;margin:0}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hero">
+ <div class="wrap">
+  <div>
+   <h1>Externalities: the whole topic on one page</h1>
+   <p class="lead">Summative revision for International GCSE Economics: theory, diagrams, policies, how to answer 1, 2, 3, 6 and 9 mark questions, and flashcards to test yourself.</p>
+   <ul class="tags"><li>Negative externalities</li><li>Positive externalities</li><li>Merit &amp; demerit goods</li><li>Government policies</li><li>Exam technique</li></ul>
+  </div>
+  <figure class="big" style="margin:0">
+   <svg viewBox="0 0 360 250" role="img" aria-label="Stacked bars: private cost 40 dollars plus external cost 15 dollars equals social cost 55 dollars for a cement factory; private benefit 30 dollars plus external benefit 20 dollars equals social benefit 50 dollars for a flu vaccine">
+    <path class="ax" d="M30 210H330"/>
+    <rect x="45" y="90" width="120" height="120" rx="4" fill="var(--mute)" opacity=".3"/>
+    <rect x="45" y="45" width="120" height="45" rx="4" fill="var(--red)"/>
+    <text x="105" y="154" text-anchor="middle">Private cost $40</text>
+    <text x="105" y="72" text-anchor="middle" style="fill:#fff">External cost $15</text>
+    <text x="105" y="34" text-anchor="middle" style="font-size:13px;font-weight:700">Social cost = $55</text>
+    <text x="105" y="228" text-anchor="middle">Cement factory</text>
+    <rect x="195" y="120" width="120" height="90" rx="4" fill="var(--mute)" opacity=".3"/>
+    <rect x="195" y="60" width="120" height="60" rx="4" fill="var(--blue)"/>
+    <text x="255" y="169" text-anchor="middle">Private benefit $30</text>
+    <text x="255" y="94" text-anchor="middle" style="fill:#fff">External benefit $20</text>
+    <text x="255" y="49" text-anchor="middle" style="font-size:13px;font-weight:700">Social benefit = $50</text>
+    <text x="255" y="228" text-anchor="middle">Flu vaccine</text>
+   </svg>
+   <p class="cap">The two formulas you must know: social costs = private costs + external costs, and social benefits = private benefits + external benefits. The red and blue parts are what third parties feel.</p>
+  </figure>
+ </div>
+</header>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .scroll{display:flex;gap:6px;padding:8px max(5vw,16px);max-width:1240px;margin:0 auto;overflow-x:auto}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;padding:10px 14px;border-radius:99px}
+nav a:hover,nav a:focus-visible{background:var(--redbg);outline:2px solid var(--red)}
+@media(max-width:900px){nav{position:static}}
+</style>
+<nav><div class="scroll">
+ <a href="#terms">Key terms</a><a href="#four">The 4 externalities</a><a href="#goods">Merit &amp; demerit</a><a href="#negpol">Fixing negative</a><a href="#pospol">Fixing positive</a><a href="#exam">How to answer</a><a href="#eval">Evaluation toolkit</a><a href="#cards">Flashcards</a>
+</div></nav>
+
+<style>
+.terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:20px}
+.t{border-top:3px solid var(--ink);padding-top:10px}
+.t b{display:block;font-family:Archivo,sans-serif;font-size:18px;margin-bottom:4px}
+.t p{margin:0;font-size:15.5px}
+.eq{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.eq div{flex:1 1 300px;background:var(--card);border:2px solid var(--ink);border-radius:14px;padding:16px 18px;font-family:Archivo,sans-serif;font-size:clamp(18px,2.4vw,24px);font-weight:800}
+.eq small{display:block;font:400 14px Inter,sans-serif;color:var(--mute);margin-top:4px}
+</style>
+<section class="band" id="terms"><div class="wrap">
+ <h2>Key terms you must define word-perfectly</h2>
+ <p class="lead">Most 2-mark questions are definitions. Learn these exactly. Two parts = two marks.</p>
+ <div class="terms">
+  <div class="t"><b>Externality</b><p>A cost or benefit that affects a <em>third party</em> not involved in producing or consuming the good, and is not included in the market price.</p></div>
+  <div class="t"><b>Third party</b><p>Anyone outside the transaction (not the buyer or the seller) who is affected by it, e.g. local residents near a factory.</p></div>
+  <div class="t"><b>Private cost / benefit</b><p>The cost paid, or benefit received, by the producer or consumer themselves.</p></div>
+  <div class="t"><b>External cost / benefit</b><p>The cost or benefit that falls on third parties. Nobody pays for it or is paid for it.</p></div>
+  <div class="t"><b>Market failure</b><p>When the free market allocates resources inefficiently: too much or too little of a good is produced or consumed.</p></div>
+  <div class="t"><b>Over-provision</b><p>When the market produces or consumes too much of a good, because people only consider private costs and ignore external costs.</p></div>
+  <div class="t"><b>Under-provision</b><p>When the market produces or consumes too little of a good, because people only consider private benefits and ignore external benefits.</p></div>
+  <div class="t"><b>Information failure</b><p>When people do not have full or accurate information, so they misjudge the costs or benefits of a good.</p></div>
+ </div>
+ <div class="eq">
+  <div>Social cost = private cost + external cost<small>Negative externality: social cost &gt; private cost</small></div>
+  <div>Social benefit = private benefit + external benefit<small>Positive externality: social benefit &gt; private benefit</small></div>
+ </div>
+</div></section>
+
+<style>
+.four{background:var(--bg);border-top:1px solid var(--line)}
+.grid4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:22px}
+.ex{border-radius:18px;padding:18px;background:var(--redbg)}
+.ex.p{background:var(--bluebg)}
+.ex svg{width:100%;max-width:420px;height:auto;display:block;background:var(--card);border-radius:12px;margin:8px 0 12px}
+.ex h3{margin-bottom:4px}
+.rule{display:inline-block;font-weight:700;border-radius:8px;padding:2px 10px;background:var(--card);margin-bottom:8px}
+.ex ul{margin:0;padding-left:20px}.ex li{margin-bottom:4px}
+@media(max-width:760px){.grid4{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band four" id="four"><div class="wrap">
+ <h2>The four externalities</h2>
+ <p class="lead">Ask two questions: is it a <b style="color:var(--red)">cost</b> or a <b style="color:var(--blue)">benefit</b> to third parties? Does it come from <b>producing</b> or <b>consuming</b> the good?</p>
+ <div class="grid4">
+
+  <article class="ex">
+   <h3>Negative externality of production</h3>
+   <span class="rule">Social cost &gt; private cost → over-provided</span>
+   <ul>
+    <li><b>Example:</b> a cement factory releases dust and CO₂; residents nearby get breathing problems and pay medical costs.</li>
+    <li>Others: noise from an airport, chemicals dumped in a river, overfishing.</li>
+    <li><b>Why it happens:</b> the firm only pays its private costs, so its price is too low and it produces too much.</li>
+   </ul>
+  </article>
+
+  <article class="ex">
+   <h3>Negative externality of consumption</h3>
+   <span class="rule">Social cost &gt; private cost → over-consumed</span>
+   <ul>
+    <li><b>Example:</b> smoking. Passive smoking harms people nearby, and the public health service pays to treat smoking-related illness.</li>
+    <li>Others: drink-driving, loud music at night, litter, sugary drinks (obesity costs).</li>
+    <li><b>Why it happens:</b> consumers only think about their own benefit, so they consume too much.</li>
+   </ul>
+  </article>
+
+  <article class="ex p">
+   <h3>Positive externality of production</h3>
+   <span class="rule">Social benefit &gt; private benefit → under-provided</span>
+   <ul>
+    <li><b>Example:</b> a firm trains its workers. When they move to other firms, those firms gain skilled staff for free.</li>
+    <li>Others: research &amp; development that other firms copy, a beekeeper whose bees pollinate nearby farms.</li>
+    <li><b>Why it happens:</b> the firm ignores the benefit to others, so it produces too little.</li>
+   </ul>
+  </article>
+
+  <article class="ex p">
+   <h3>Positive externality of consumption</h3>
+   <span class="rule">Social benefit &gt; private benefit → under-consumed</span>
+   <ul>
+    <li><b>Example:</b> a flu vaccine. The vaccinated person is less likely to pass flu on, so others are protected too (herd immunity).</li>
+    <li>Others: education (a more productive, better informed society), healthcare, public transport use (less traffic).</li>
+    <li><b>Why it happens:</b> people only consider their private benefit, so they consume too little.</li>
+   </ul>
+  </article>
+ </div>
+ <p style="margin-top:18px"><b>Exam tip:</b> at International GCSE you do not need externality diagrams. Use the formulas, a clear definition and a real example from the question. The diagrams you do need are supply and demand diagrams for taxes and subsidies (below).</p>
+</div></section>
+
+<style>
+.goods{background:var(--ink);color:var(--bg)}
+.goods h2,.goods h3{color:var(--bg)}
+.vs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:20px}
+.vs article{border-radius:18px;padding:22px;background:var(--bg);color:var(--ink)}
+.vs article h3{color:var(--ink);font-size:26px}
+.vs .dm{border-top:8px solid var(--red)}.vs .mg{border-top:8px solid var(--blue)}
+.def{font-size:17.5px;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0;padding:0;list-style:none}
+.chips li{border:1px solid var(--line);border-radius:99px;padding:4px 12px;font-size:14px}
+@media(max-width:760px){.vs{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band goods" id="goods"><div class="wrap">
+ <h2>Demerit goods and merit goods</h2>
+ <p style="opacity:.85">Both are caused by externalities <em>and</em> information failure: people misjudge how harmful or how useful the good really is.</p>
+ <div class="vs">
+  <article class="dm">
+   <h3>Demerit good</h3>
+   <p class="def">A good whose consumption creates <span style="color:var(--red)">external costs</span> for third parties. It is overconsumed in a free market, because consumers underestimate the harm it does.</p>
+   <p>Free market: over-consumed.</p>
+   <ul class="chips"><li>Cigarettes</li><li>Alcohol</li><li>Sugary drinks</li><li>Gambling</li><li>Vaping</li><li>Fast food</li></ul>
+   <p style="margin-top:12px">Policies: <b>taxes, regulation/bans, minimum age laws, information campaigns</b>.</p>
+  </article>
+  <article class="mg">
+   <h3>Merit good</h3>
+   <p class="def">A good whose consumption creates <span style="color:var(--blue)">external benefits</span> for third parties. It is underconsumed in a free market, because consumers underestimate its benefits.</p>
+   <p>Free market: under-consumed.</p>
+   <ul class="chips"><li>Education</li><li>Healthcare</li><li>Vaccinations</li><li>Museums &amp; libraries</li><li>Sports facilities</li><li>Public transport</li></ul>
+   <p style="margin-top:12px">Policies: <b>subsidies, legislation, advertising, direct provision</b>.</p>
+  </article>
+ </div>
+</div></section>
+
+<style>
+.pol{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px;margin-top:22px}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.pc h3{font-size:22px}
+.pc .how{font-size:15.5px}
+.pc svg{width:100%;max-width:380px;height:auto;display:block;margin:4px 0 10px}
+.pm{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:6px}
+.pm h4{margin:0 0 4px;font-size:15px}
+.pm ul{margin:0;padding-left:18px;font-size:15px}.pm li{margin-bottom:3px}
+.plus h4{color:var(--blue)}.minus h4{color:var(--red)}
+.best{margin-top:12px;padding-top:10px;border-top:1px dashed var(--line);font-size:15px}
+.negp{background:var(--redbg)}.posp{background:var(--bluebg)}
+@media(max-width:480px){.pm{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band negp" id="negpol"><div class="wrap">
+ <h2>Fixing negative externalities</h2>
+ <p class="lead" style="color:var(--ink)">Goal: <b>reduce</b> over-provision, so that less of the harmful good is produced or consumed. Two market-based policies (tax, permits) and one direct policy (regulation).</p>
+ <div class="pol">
+
+  <article class="pc">
+   <h3>Indirect tax</h3>
+   <svg viewBox="0 0 380 230" role="img" aria-label="Supply and demand diagram: an indirect tax shifts supply left from S to S1, price rises from P to P1 and quantity falls from Q to Q1">
+    <path class="ax" d="M40 18V210H335"/>
+    <text x="44" y="14">Price</text><text x="335" y="226" text-anchor="end">Quantity</text>
+    <path class="ds" d="M139 95V210M139 95H40M179 123V210M179 123H40"/>
+    <line class="ln" x1="60" y1="40" x2="290" y2="200"/><line class="ln" x1="60" y1="190" x2="290" y2="60"/><line class="lr" x1="60" y1="140" x2="270" y2="21"/>
+    <path class="lr" d="M100 164V124M95 130l5-7 5 7" style="stroke-width:1.6"/>
+    <text x="106" y="150" style="fill:var(--red)">tax</text>
+    <text x="294" y="203">D</text><text x="294" y="64">S</text><text x="274" y="24" style="fill:var(--red)">S1 (S + tax)</text>
+    <text x="139" y="224" text-anchor="middle">Q1</text><text x="179" y="224" text-anchor="middle">Q</text>
+    <text x="35" y="99" text-anchor="end">P1</text><text x="35" y="127" text-anchor="end">P</text>
+   </svg>
+   <p class="how"><b>How it works:</b> tax raises the firm's costs → supply shifts left from S to S1 → price rises from P to P1 and quantity falls from Q to Q1 → less pollution or harm for third parties. The polluter pays: the external cost is now inside the price.</p>
+   <div class="pm">
+    <div class="plus"><h4>Advantages</h4><ul><li>“Polluter pays”: the external cost is internalised</li><li>Raises tax revenue to spend on clean-up or healthcare</li><li>Firms have an incentive to find cleaner methods</li></ul></div>
+    <div class="minus"><h4>Disadvantages</h4><ul><li>Little effect if demand is price inelastic (cigarettes, petrol)</li><li>Regressive: hurts people on low incomes most</li><li>Hard to measure the external cost, so the tax may be wrong</li><li>Smuggling, black markets, firms relocating abroad</li></ul></div>
+   </div>
+   <p class="best"><b>Works best when:</b> demand is price elastic and the tax is close to the size of the external cost.</p>
+  </article>
+
+  <article class="pc">
+   <h3>Tradable pollution permits</h3>
+   <p class="how"><b>How it works:</b> the government sets a <b>cap</b> on total pollution and issues permits (e.g. 1 permit = 1 tonne of CO₂). Firms that pollute less can <b>sell</b> spare permits; firms that pollute more must <b>buy</b> them. The cap is reduced over time. Real example: the EU Emissions Trading System, which covers firms in Cyprus.</p>
+   <div class="pm">
+    <div class="plus"><h4>Advantages</h4><ul><li>Total pollution is capped, so the outcome is certain</li><li>Clean firms earn money by selling permits: a reward for investing in green technology</li><li>Pollution is cut where it is cheapest to cut</li><li>Government can tighten the cap each year</li></ul></div>
+    <div class="minus"><h4>Disadvantages</h4><ul><li>Hard to set the right cap: too many permits → low price → little incentive</li><li>Monitoring and enforcement are costly</li><li>Big firms may just buy permits and keep polluting</li><li>Firms may move to countries without permits</li><li>Higher costs passed on to consumers as higher prices</li></ul></div>
+   </div>
+   <p class="best"><b>Works best when:</b> pollution can be measured accurately and the cap is set tight enough.</p>
+  </article>
+
+  <article class="pc">
+   <h3>Government regulation</h3>
+   <p class="how"><b>How it works:</b> laws that limit or ban the harmful activity, backed by fines or licences. Examples: emission limits for factories and cars, bans on smoking in public places, a minimum age of 18 to buy alcohol or tobacco, bans on single-use plastics.</p>
+   <div class="pm">
+    <div class="plus"><h4>Advantages</h4><ul><li>Simple and easy to understand</li><li>Fast and certain for very harmful activities (an outright ban)</li><li>Does not depend on price elasticity</li><li>Fines raise some revenue</li></ul></div>
+    <div class="minus"><h4>Disadvantages</h4><ul><li>Expensive to monitor and enforce; needs inspectors</li><li>No incentive to cut pollution below the legal limit</li><li>Fines may be too low, so firms pay and carry on</li><li>Bans can create black markets</li><li>One rule for all firms, whatever their costs</li></ul></div>
+   </div>
+   <p class="best"><b>Works best when:</b> the harm is serious, easy to observe and the law is strictly enforced.</p>
+  </article>
+ </div>
+ <p style="margin-top:18px"><b>Also useful:</b> information and advertising campaigns (e.g. health warnings on cigarette packets) tackle the information failure behind demerit goods.</p>
+</div></section>
+
+<section class="band posp" id="pospol"><div class="wrap">
+ <h2>Fixing positive externalities</h2>
+ <p class="lead" style="color:var(--ink)">Goal: <b>increase</b> the production or consumption of goods that are under-provided. Four government responses to learn.</p>
+ <div class="pol">
+
+  <article class="pc">
+   <h3>Subsidies</h3>
+   <svg viewBox="0 0 380 230" role="img" aria-label="Supply and demand diagram: a subsidy shifts supply right from S to S1, price falls from P to P1 and quantity rises from Q to Q1">
+    <path class="ax" d="M40 18V210H335"/>
+    <text x="44" y="14">Price</text><text x="335" y="226" text-anchor="end">Quantity</text>
+    <path class="ds" d="M147 101V210M147 101H40M187 128V210M187 128H40"/>
+    <line class="ln" x1="60" y1="40" x2="290" y2="200"/><line class="ln" x1="60" y1="150" x2="290" y2="20"/><line class="lb" x1="60" y1="200" x2="290" y2="70"/>
+    <path class="lb" d="M90 136V178M85 172l5 7 5-7" style="stroke-width:1.6"/>
+    <text x="96" y="162" style="fill:var(--blue)">subsidy</text>
+    <text x="294" y="203">D</text><text x="294" y="24">S</text><text x="294" y="74" style="fill:var(--blue)">S1 (S + subsidy)</text>
+    <text x="147" y="224" text-anchor="middle">Q</text><text x="187" y="224" text-anchor="middle">Q1</text>
+    <text x="35" y="105" text-anchor="end">P</text><text x="35" y="132" text-anchor="end">P1</text>
+   </svg>
+   <p class="how"><b>How it works:</b> the government pays producers per unit → costs fall → supply shifts right from S to S1 → price falls from P to P1 and quantity rises from Q to Q1 → more people benefit, and so do third parties. Examples: subsidised vaccines, school meals, public transport tickets, solar panels.</p>
+   <div class="pm">
+    <div class="plus"><h4>Advantages</h4><ul><li>Lower prices make merit goods affordable, helping low-income families</li><li>Increases consumption, so third parties gain more external benefits</li><li>Firms can invest and expand</li></ul></div>
+    <div class="minus"><h4>Disadvantages</h4><ul><li>Opportunity cost: money not spent on other services</li><li>Paid for by taxes or borrowing</li><li>Hard to measure the external benefit, so the subsidy may be too big or too small</li><li>Firms may become inefficient and dependent</li><li>Small effect if demand is price inelastic</li></ul></div>
+   </div>
+   <p class="best"><b>Works best when:</b> price is the main reason people consume too little.</p>
+  </article>
+
+  <article class="pc">
+   <h3>Legislation</h3>
+   <p class="how"><b>How it works:</b> the law makes consumption compulsory. Examples: compulsory schooling up to age 15 or 16, vaccinations required before starting school, compulsory health insurance.</p>
+   <div class="pm">
+    <div class="plus"><h4>Advantages</h4><ul><li>Guarantees a minimum level of consumption</li><li>Quick and clear</li><li>Cheap for the government compared with subsidies</li></ul></div>
+    <div class="minus"><h4>Disadvantages</h4><ul><li>Costly to enforce and check</li><li>Removes freedom of choice; may be unpopular</li><li>Does not guarantee quality (attending school ≠ learning)</li><li>Poor families may still struggle with the cost</li></ul></div>
+   </div>
+   <p class="best"><b>Works best when:</b> the external benefit is very large, e.g. vaccines against serious diseases.</p>
+  </article>
+
+  <article class="pc">
+   <h3>Advertising &amp; awareness campaigns</h3>
+   <p class="how"><b>How it works:</b> the government gives information to correct information failure, so people value the good properly and demand rises (the demand curve shifts right). Examples: “get your flu jab” campaigns, “5 a day” healthy eating, campaigns about the benefits of staying in education.</p>
+   <div class="pm">
+    <div class="plus"><h4>Advantages</h4><ul><li>Tackles the root cause: lack of information</li><li>Relatively cheap</li><li>Keeps freedom of choice</li><li>Can change behaviour for the long run</li></ul></div>
+    <div class="minus"><h4>Disadvantages</h4><ul><li>Slow to work; results are uncertain</li><li>People may ignore adverts</li><li>Hard to measure whether it worked</li><li>Still an opportunity cost</li></ul></div>
+   </div>
+   <p class="best"><b>Works best when:</b> people underconsume because they don't know the benefits, not because of price.</p>
+  </article>
+
+  <article class="pc">
+   <h3>Direct provision</h3>
+   <p class="how"><b>How it works:</b> the government provides the good itself, free or at a low price, paid for from taxes. Examples: state schools, public hospitals, free vaccinations, public libraries and parks.</p>
+   <div class="pm">
+    <div class="plus"><h4>Advantages</h4><ul><li>Everyone can access it, whatever their income (equity)</li><li>Government controls the quantity, so it can make sure enough is provided</li><li>Can set minimum quality standards</li></ul></div>
+    <div class="minus"><h4>Disadvantages</h4><ul><li>Very expensive: huge opportunity cost, higher taxes</li><li>No profit motive → may be inefficient or low quality</li><li>Free goods may be overused → waiting lists, queues</li><li>Less choice for consumers</li></ul></div>
+   </div>
+   <p class="best"><b>Works best when:</b> the good is essential and private firms would not supply enough of it.</p>
+  </article>
+ </div>
+</div></section>
+
+<style>
+.exam .marks{display:grid;gap:18px;margin-top:22px}
+.mk{display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.num{font-family:Archivo,sans-serif;font-weight:800;font-size:56px;line-height:1;color:var(--red)}
+.num small{display:block;font:600 14px Inter,sans-serif;color:var(--mute);margin-top:6px}
+.cmd{font-weight:700;font-size:17px;margin-bottom:6px}
+.steps{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.steps span{background:var(--redbg);border-radius:10px;padding:6px 12px;font-weight:600;font-size:14.5px}
+.q{font-weight:700;margin:12px 0 6px}
+.ans{border-left:4px solid var(--blue);background:var(--bluebg);padding:12px 14px;border-radius:0 12px 12px 0;font-size:15.5px}
+.ans p{max-width:none}.ans p:last-child{margin-bottom:0}
+.ans mark{background:none;color:var(--red);font-weight:700}
+.tip{font-size:15px;color:var(--mute);margin-top:10px}
+.lvl{display:grid;gap:4px;margin:10px 0;max-width:520px}
+.lvl div{display:flex;align-items:center;gap:10px;font-size:14px}
+.lvl i{display:block;height:12px;border-radius:6px;background:var(--red)}
+details{margin-top:10px}summary{cursor:pointer;font-weight:700;color:var(--blue);padding:8px 0;min-height:44px}
+@media(max-width:620px){.mk{grid-template-columns:minmax(0,1fr)}.num{font-size:44px}}
+</style>
+<section class="band exam" id="exam"><div class="wrap">
+ <h2>How to answer each type of question</h2>
+ <p class="lead">The marks tell you how much to write. Always use the <b>context</b> in the question (the firm, the product, the country). Without context, top marks are not possible.</p>
+ <div class="marks">
+
+  <div class="mk"><div class="num">1<small>mark</small></div><div>
+   <div class="cmd">Multiple choice · Identify · State</div>
+   <p>One correct answer. No explanation needed. Read all four options: one is usually a trap that is “nearly right”.</p>
+   <p class="q">Which of the following is an example of a positive externality of consumption?</p>
+   <div class="ans"><p>A Pollution from a car factory &nbsp;·&nbsp; <mark>B A person getting a flu vaccine</mark> &nbsp;·&nbsp; C Noise from a nightclub &nbsp;·&nbsp; D A firm training its workers</p></div>
+   <p class="tip">Trap: D is a positive externality of <em>production</em>, not consumption.</p>
+  </div></div>
+
+  <div class="mk"><div class="num">2<small>marks</small></div><div>
+   <div class="cmd">Define · What is meant by · Calculate</div>
+   <div class="steps"><span>Part 1 of definition = 1 mark</span><span>Part 2 / example = 1 mark</span></div>
+   <p class="q">What is meant by a demerit good?</p>
+   <div class="ans"><p>A good whose consumption creates negative externalities (external costs) for third parties <mark>(1)</mark>, which is overconsumed in a free market because consumers underestimate its harm <mark>(1)</mark>.</p></div>
+   <p class="q">A factory's private cost is $40 per unit and the external cost is $15 per unit. Calculate the social cost per unit.</p>
+   <div class="ans"><p>Social cost = private cost + external cost = $40 + $15 <mark>(1)</mark> = $55 per unit <mark>(1)</mark>.</p></div>
+   <p class="tip">Always show the formula and the working, and include units ($, %).</p>
+  </div></div>
+
+  <div class="mk"><div class="num">3<small>marks</small></div><div>
+   <div class="cmd">Explain one…</div>
+   <div class="steps"><span>1 · Identify the point</span><span>2 · Develop it: because… this means…</span><span>3 · Apply it to the context</span></div>
+   <p class="q">Explain one reason why the government of Cyprus might subsidise flu vaccines.</p>
+   <div class="ans"><p>Flu vaccines are a merit good that create positive externalities of consumption <mark>(identify)</mark>. A vaccinated person is less likely to pass flu on to others, so third parties benefit too, but individuals only consider their private benefit, so too few people get vaccinated <mark>(develop)</mark>. A subsidy lowers the price of the vaccine, so more people in Cyprus get vaccinated and fewer people need hospital treatment in winter <mark>(context)</mark>.</p></div>
+   <p class="tip">Examiners take a mark off if the answer is not linked to the context in the question. Only explain ONE reason: a second one earns nothing.</p>
+  </div></div>
+
+  <div class="mk"><div class="num">6<small>marks</small></div><div>
+   <div class="cmd">Analyse… (one-sided, no evaluation)</div>
+   <div class="steps"><span>2 developed points</span><span>Chains of reasoning: A → B → C → D</span><span>Context in every paragraph</span><span>Diagram if helpful</span></div>
+   <div class="lvl"><div><i style="width:33%"></i>Level 1 · 1–2 marks: points listed, little development</div><div><i style="width:66%"></i>Level 2 · 3–4 marks: some chains, some context</div><div><i style="width:100%"></i>Level 3 · 5–6 marks: developed chains, fully in context</div></div>
+   <p class="q">Analyse the negative externalities caused by a cement factory built near a village.</p>
+   <details><summary>Show the model answer</summary>
+   <div class="ans">
+    <p><b>Point 1.</b> The cement factory releases dust and carbon dioxide into the air. Villagers breathe in the polluted air, so more of them suffer from asthma and other breathing problems. <mark>→</mark> Families pay more for medicines and doctors, and the public health service has higher costs. <mark>→</mark> These are external costs because the villagers are third parties who are not buying or selling cement, and the factory does not pay for this damage. <mark>→</mark> The social cost of cement is therefore greater than the private cost, so cement is over-provided and sold at a price that is too low.</p>
+    <p><b>Point 2.</b> The factory uses heavy lorries to transport cement through the village. <mark>→</mark> This causes noise, traffic congestion and damage to local roads. <mark>→</mark> Villagers lose sleep and spend more time travelling, and the local council must pay to repair the roads using taxpayers' money. <mark>→</mark> House prices near the factory may fall, so homeowners lose wealth. <mark>→</mark> Again, these costs are not included in the price of cement, so society as a whole is worse off.</p>
+   </div></details>
+   <p class="tip">Use connectives that build chains: “this leads to…”, “as a result…”, “therefore…”, “which means that…”.</p>
+  </div></div>
+
+  <div class="mk"><div class="num">9<small>marks</small></div><div>
+   <div class="cmd">Assess… (two-sided + judgement)</div>
+   <div class="steps"><span>Side A: 2 chains for</span><span>Side B: 2 chains against</span><span>Both sides in context</span><span>Judgement: “it depends on…”</span></div>
+   <div class="lvl"><div><i style="width:33%"></i>Level 1 · 1–3 marks: one side, or points listed</div><div><i style="width:66%"></i>Level 2 · 4–6 marks: both sides, partly developed</div><div><i style="width:100%"></i>Level 3 · 7–9 marks: balanced, developed, in context</div></div>
+   <p class="q">Assess the effectiveness of a tax on sugary drinks in reducing negative externalities.</p>
+   <details><summary>Show the model answer</summary>
+   <div class="ans">
+    <p><b>For (1).</b> A tax on sugary drinks increases producers' costs, so supply shifts to the left and the price of drinks such as cola rises. <mark>→</mark> As the price rises, the quantity demanded falls, so people drink fewer sugary drinks. <mark>→</mark> This reduces obesity, tooth decay and type 2 diabetes. <mark>→</mark> The health service spends less on treating these illnesses, so taxpayers (third parties) bear lower external costs, and over-consumption is reduced.</p>
+    <p><b>For (2).</b> The tax also raises revenue for the government. <mark>→</mark> This can be spent on school sport or healthy-eating campaigns, which reduce obesity further. In addition, producers may reformulate their drinks with less sugar to avoid the tax, which reduces harm even if people keep buying the same brands.</p>
+    <p><b>Against (1).</b> However, demand for sugary drinks may be price inelastic because they are habit-forming, heavily branded and a small part of most people's spending. <mark>→</mark> A higher price would then cause only a small fall in quantity demanded. <mark>→</mark> Most people would carry on drinking them and simply pay more, so the external costs would remain high.</p>
+    <p><b>Against (2).</b> The tax is regressive: low-income households spend a larger share of their income on it, so it increases inequality. It is also hard for the government to measure the true external cost, so the tax may be set too low to change behaviour or too high (government failure). Consumers could also switch to untaxed sugary foods such as sweets.</p>
+    <p><b>Judgement.</b> A sugar tax can reduce negative externalities, but its effectiveness <b>depends on</b> the price elasticity of demand and the size of the tax. If demand is inelastic, the tax mainly raises revenue rather than changing behaviour. It is likely to be most effective when combined with education campaigns and regulation, such as limits on advertising to children.</p>
+   </div></details>
+   <p class="tip">Write about 4 short paragraphs + a conclusion. The judgement must not just repeat earlier points: say what the answer <em>depends on</em>.</p>
+  </div></div>
+ </div>
+
+ <h3 style="margin-top:34px">Practise these 9-mark questions</h3>
+ <p>Plan each one in 3 minutes: 2 points for, 2 points against, 1 “it depends on”.</p>
+ <ol>
+  <li>Assess whether tradable pollution permits are the best way to reduce pollution from factories.</li>
+  <li>Assess whether regulation is more effective than taxation in reducing smoking.</li>
+  <li>Assess the effectiveness of subsidies in increasing the consumption of merit goods such as public transport.</li>
+  <li>Assess the use of advertising campaigns to encourage people to get vaccinated.</li>
+  <li>Assess whether the government should provide education free of charge.</li>
+ </ol>
+</div></section>
+
+<style>
+.eval{background:var(--ink);color:var(--bg)}
+.eval h2{color:var(--bg)}
+.ev{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:14px;margin-top:20px}
+.ev div{background:var(--bg);color:var(--ink);border-radius:14px;padding:16px}
+.ev b{display:block;font-family:Archivo,sans-serif;font-size:18px;margin-bottom:4px;color:var(--red)}
+.ev p{margin:0;font-size:15px}
+</style>
+<section class="band eval" id="eval"><div class="wrap">
+ <h2>Evaluation toolkit for 9-mark answers</h2>
+ <p style="opacity:.85">Use these to write the “against” side and the judgement. Start the sentence with <b>“However, it depends on…”</b></p>
+ <div class="ev">
+  <div><b>Price elasticity of demand</b><p>If demand is inelastic (addictive or essential goods), a tax or subsidy changes quantity only a little.</p></div>
+  <div><b>Measuring the externality</b><p>External costs and benefits are hard to put a money value on, so the tax, subsidy or cap may be wrong.</p></div>
+  <div><b>Enforcement &amp; monitoring</b><p>Regulation and permits only work if firms are checked and fines are high enough.</p></div>
+  <div><b>Opportunity cost</b><p>Money spent on subsidies or direct provision cannot be spent on other services, or means higher taxes.</p></div>
+  <div><b>Equity</b><p>Taxes on demerit goods are regressive; subsidies and free provision help the poorest.</p></div>
+  <div><b>Short run vs long run</b><p>Campaigns and green investment take time; bans work immediately.</p></div>
+  <div><b>Unintended consequences</b><p>Black markets, smuggling, firms moving abroad, overuse of free services.</p></div>
+  <div><b>Government failure</b><p>Intervention can make things worse if it is badly designed, too costly or not enforced.</p></div>
+  <div><b>Combination of policies</b><p>Policies work best together, e.g. a tax + an information campaign + age limits.</p></div>
+ </div>
+</div></section>
+
+<style>
+.cards{background:var(--bluebg)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:16px 0 20px}
+.bar button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.bar button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.bar button:focus-visible,.fc:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.bar .act{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+#deck{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px}
+.fc{perspective:1000px;height:230px;border:0;background:none;padding:0;cursor:pointer;font:inherit;color:inherit;text-align:left;border-radius:16px}
+.in{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d}
+.fc.on .in{transform:rotateY(180deg)}
+.f,.b{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:16px;padding:18px;display:flex;flex-direction:column;overflow:auto}
+.f{background:var(--card);border:1px solid var(--line);justify-content:space-between}
+.f strong{font-family:Archivo,sans-serif;font-size:21px;line-height:1.15}
+.b{transform:rotateY(180deg);background:var(--ink);color:var(--bg);font-size:15px;line-height:1.45;justify-content:center}
+.cat{font-size:13px;font-weight:700;color:var(--blue)}
+.cat.n{color:var(--red)}
+.hint{font-size:13px;color:var(--mute)}
+#count{font-size:14px;color:var(--mute)}
+</style>
+<section class="band cards" id="cards"><div class="wrap">
+ <h2>Flashcards: test yourself</h2>
+ <p class="lead" style="color:var(--ink)">Tap a card to flip it. Say the answer out loud first, then check. Filter by topic or shuffle the deck.</p>
+ <div class="bar" id="bar">
+  <button type="button" data-c="All" aria-pressed="true">All</button>
+  <button type="button" data-c="Key terms" aria-pressed="false">Key terms</button>
+  <button type="button" data-c="Negative" aria-pressed="false">Negative</button>
+  <button type="button" data-c="Positive" aria-pressed="false">Positive</button>
+  <button type="button" data-c="Policies" aria-pressed="false">Policies</button>
+  <button type="button" data-c="Exam" aria-pressed="false">Exam technique</button>
+  <span class="act"><button type="button" id="shuf">Shuffle</button><button type="button" id="flipall">Flip all</button></span>
+ </div>
+ <p id="count"></p>
+ <div id="deck"></div>
+</div></section>
+
+<footer class="band" style="padding-block:28px"><div class="wrap"><p style="color:var(--mute);font-size:14px;margin:0">Written for the Pearson Edexcel International GCSE Economics question styles (1, 2, 3, 6 and 9 marks). Check details against your teacher's notes and the previous test.</p></div></footer>
+
+<script>
+{
+const C=[
+["Key terms","Externality","A cost or benefit that affects a third party not involved in producing or consuming the good, and is not reflected in the market price."],
+["Key terms","Third party","Anyone outside the transaction (not the buyer or seller) who is affected by it, e.g. residents living near a factory."],
+["Key terms","Social cost","Private cost + external cost. The full cost of an activity to society."],
+["Key terms","Social benefit","Private benefit + external benefit. The full benefit of an activity to society."],
+["Key terms","Market failure","When the free market allocates resources inefficiently, so too much or too little of a good is produced or consumed."],
+["Key terms","Information failure","When people lack full or accurate information, so they misjudge the costs or benefits of a good (e.g. underestimate the harm of smoking)."],
+["Key terms","Over-provision","When too much of a good is produced or consumed because people ignore the external costs. Goods with external costs are over-provided."],
+["Key terms","Under-provision","When too little of a good is produced or consumed because people ignore the external benefits. Goods with external benefits are under-provided."],
+["Negative","Negative externality of production: example + effect","A factory pollutes the air; residents get breathing problems and pay medical costs. Social costs > private costs, so the good is over-provided and its price is too low."],
+["Negative","Negative externality of consumption: example + effect","Smoking: passive smoking harms others and the health service pays for treatment. Social costs > private costs, so the good is over-consumed."],
+["Negative","Why does a free market overproduce goods with negative externalities?","Producers and consumers only consider private costs and benefits and ignore external costs, so the price is too low and too much is produced."],
+["Negative","Demerit good","A good whose consumption creates external costs and which is overconsumed in a free market, because consumers underestimate its harm. E.g. cigarettes, alcohol, sugary drinks."],
+["Positive","Positive externality of production: example + effect","A firm trains workers who later move to other firms, which benefit from their skills. Also R&D, bees pollinating farms. Social benefits > private benefits, so the good is under-provided."],
+["Positive","Positive externality of consumption: example + effect","Vaccination protects other people from disease (herd immunity). Social benefits > private benefits, so the good is under-consumed."],
+["Positive","Merit good","A good whose consumption creates external benefits and which is underconsumed in a free market, because consumers underestimate its benefits. E.g. education, healthcare, vaccines."],
+["Positive","Why does a free market underprovide merit goods?","People only consider their private benefit, ignore benefits to others, and often underestimate the benefit to themselves (information failure)."],
+["Policies","Indirect tax: how it works","Raises firms' costs → supply shifts left → price up, quantity down → less is produced and consumed. Polluter pays; revenue can fund clean-up."],
+["Policies","Indirect tax: 3 drawbacks","Weak if demand is price inelastic; regressive (hits low incomes hardest); hard to measure the external cost. Also smuggling and black markets."],
+["Policies","Tradable pollution permits","Government caps total pollution and issues permits. Clean firms sell spare permits; heavy polluters must buy more. Example: EU Emissions Trading System."],
+["Policies","Permits: 1 advantage, 1 disadvantage","+ Pollution is capped with certainty and firms are rewarded for going green. − Hard to set the right cap: too many permits → low price → little incentive."],
+["Policies","Regulation","Laws that limit or ban harmful activities: emission limits, smoking bans, minimum age 18. + Simple, fast, certain. − Costly to enforce, no incentive to beat the limit, black markets."],
+["Policies","Subsidy: how it works","Government payment to producers → costs fall → supply shifts right → price down, quantity up → more of the merit good is consumed."],
+["Policies","Subsidy: drawbacks","Opportunity cost; funded by taxes; hard to measure the external benefit; firms may become inefficient and dependent; weak if demand is inelastic."],
+["Policies","Legislation (positive externalities)","Makes consumption compulsory: compulsory schooling, vaccines needed for school. + Guarantees consumption. − Enforcement cost, less freedom, no guarantee of quality."],
+["Policies","Advertising & awareness campaigns","Information corrects information failure (flu jab adverts, healthy eating). + Tackles the root cause, fairly cheap. − Slow, may be ignored, hard to measure."],
+["Policies","Direct provision","Government supplies the good free or cheaply: state schools, public hospitals, free vaccines. + Everyone can access it. − Very expensive, may be inefficient, waiting lists, overuse."],
+["Exam","3-mark ‘Explain’","Identify the point (1) + develop it with ‘because / this means’ (1) + apply it to the context in the question (1). Only one reason."],
+["Exam","6-mark ‘Analyse’","One-sided. About two developed chains of reasoning, fully in context. No evaluation needed. A labelled diagram helps."],
+["Exam","9-mark ‘Assess’","Two-sided: chains for AND against, both in context, then a judgement that says what the answer depends on."],
+["Exam","Five ‘it depends on’ points","Price elasticity of demand; measuring the externality; enforcement; opportunity cost; short run vs long run. Also equity and government failure."],
+["Exam","Government failure","When government intervention makes resource allocation worse, e.g. a tax set at the wrong level, a wasted subsidy, a law that is not enforced."]
+];
+const deck=document.getElementById('deck'),cnt=document.getElementById('count'),bar=document.getElementById('bar');
+let cur='All',list=C.slice(),allOn=false;
+const esc=s=>s.replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+function draw(){
+ const v=list.filter(c=>cur==='All'||c[0]===cur);
+ cnt.textContent=v.length+' cards';
+ deck.innerHTML=v.map(c=>'<button type="button" class="fc'+(allOn?' on':'')+'" aria-label="Flashcard: '+esc(c[1])+'"><span class="in"><span class="f"><span class="cat'+(c[0]==='Negative'?' n':'')+'">'+esc(c[0])+'</span><strong>'+esc(c[1])+'</strong><span class="hint">Tap to flip</span></span><span class="b">'+esc(c[2])+'</span></span></button>').join('');
+}
+deck.addEventListener('click',e=>{const b=e.target.closest('.fc');if(b)b.classList.toggle('on')});
+bar.addEventListener('click',e=>{const b=e.target.closest('button[data-c]');if(!b)return;cur=b.dataset.c;for(const x of bar.querySelectorAll('button[data-c]'))x.setAttribute('aria-pressed',x===b?'true':'false');allOn=false;draw()});
+document.getElementById('shuf').addEventListener('click',()=>{for(let i=list.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[list[i],list[j]]=[list[j],list[i]]}allOn=false;draw()});
+document.getElementById('flipall').addEventListener('click',e=>{allOn=!allOn;e.target.textContent=allOn?'Hide answers':'Flip all';draw()});
+draw();
+}
+</script>
+</body>
+</html>
